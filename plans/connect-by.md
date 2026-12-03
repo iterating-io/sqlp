@@ -11,7 +11,7 @@ FROM dual CONNECT BY LEVEL <= 5;
 
 ## 행 수와 블록 접근
 
-레벨 1~5와 5행. 하위가 FAST DUAL이면 DUAL 데이터 블록 0 gets. 반복 탐색에서 몇 번 블록을 얻는지는 자식 access와 Starts로 확인합니다.
+레벨 1–5와 5행. 하위가 FAST DUAL이면 DUAL 데이터 블록 0 gets. 반복 탐색에서 몇 번 블록을 얻는지는 자식 access와 Starts로 확인합니다.
 
 [실습 데이터](실습-데이터.md)의 기본 배치와 위 조건을 사용한 계산입니다. 예제 SQL의 실제 접근 경로는 통계, 버전, 실행 환경에 따라 달라질 수 있습니다.
 

@@ -1,6 +1,6 @@
 # JOIN FILTER CREATE
 
-build row source에서 조인 키 1~3을 읽고 Bloom filter를 만듭니다. 같은 :BF 이름의 소비 노드로 이어서 읽습니다.
+build row source에서 조인 키 1–3을 읽고 Bloom filter를 만듭니다. 같은 :BF 이름의 소비 노드로 이어서 읽습니다.
 
 ## SQL 예제
 
